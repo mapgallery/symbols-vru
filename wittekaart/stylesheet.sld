@@ -17,7 +17,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-Ziekenhuis.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-Ziekenhuis.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -35,7 +35,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-Apothekers.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-Apothekers.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -53,7 +53,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-RAV.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-RAV.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -71,7 +71,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-Gehandicaptenzorg.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-Gehandicaptenzorg.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -89,7 +89,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-GGD.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-GGD.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -107,7 +107,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-GGZ.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-GGZ.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -125,7 +125,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-Huisartsen.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-Huisartsen.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -143,7 +143,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-Huisartsen.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-Huisartsen.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -161,7 +161,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-Jeugdzorg.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-Jeugdzorg.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -179,7 +179,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-rest.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-rest.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -197,7 +197,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-NRK.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-NRK.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -215,7 +215,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-rest.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-rest.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -233,7 +233,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-Revalidatiecentra.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-Revalidatiecentra.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -251,7 +251,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-Thuiszorg.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-Thuiszorg.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -269,7 +269,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-Verloskunde.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-Verloskunde.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>
@@ -287,7 +287,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imroi.github.io/diversen/wittekaart/WK-Verpleging.png"/>
+                <OnlineResource xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mapgallery.github.io/symbols-vru/wittekaart/WK-Verpleging.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>7</Size>

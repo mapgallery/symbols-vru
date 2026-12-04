@@ -8,7 +8,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-Ziekenhuis.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-Ziekenhuis.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -21,7 +21,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-Apothekers.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-Apothekers.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -34,7 +34,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-RAV.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-RAV.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -47,7 +47,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-Gehandicaptenzorg.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-Gehandicaptenzorg.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -60,7 +60,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-GGD.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-GGD.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -73,7 +73,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-GGZ.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-GGZ.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -86,7 +86,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-Huisartsen.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-Huisartsen.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -99,7 +99,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-Huisartsen.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-Huisartsen.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -112,7 +112,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-Jeugdzorg.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-Jeugdzorg.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -125,7 +125,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-rest.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-rest.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -138,7 +138,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-NRK.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-NRK.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -151,7 +151,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-rest.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-rest.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -164,7 +164,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-Revalidatiecentra.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-Revalidatiecentra.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -177,7 +177,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-Thuiszorg.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-Thuiszorg.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -190,7 +190,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-Verloskunde.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-Verloskunde.png",
           "sizeUnit": "m",
           "allowOverlap": true
         }
@@ -203,7 +203,7 @@
         {
           "kind": "Icon",
           "size": 7,
-          "image": "https://imroi.github.io/diversen/wittekaart/WK-Verpleging.png",
+          "image": "https://mapgallery.github.io/symbols-vru/wittekaart/WK-Verpleging.png",
           "allowOverlap": true
         }
       ]

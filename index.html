@@ -6,18 +6,18 @@
 <body>
 <script>
     (async () => {
-        const main = 'https://github.com/imroi/vru/blob/main/';
-        const response = await fetch('https://api.github.com/repos/imroi/vru/contents/');
+        const main = 'https://github.com/mapgallery/symbols-vru/blob/main/';
+        const response = await fetch('https://api.github.com/repos/mapgallery/symbols-vru/contents/');
         const data = await response.json();
         let htmlString = `<div class="container">
             <nav class="navbar navbar-expand-lg">
             <div class="container-fluid">
             <ol class="breadcrumb">
-                <li class="breadcrumb-item"><a href="https://imroi.github.io/vru/">Home</a></li>
+                <li class="breadcrumb-item"><a href="https://mapgallery.github.io/symbols-vru/">Home</a></li>
             </ol>
             <a class="navbar-brand" href="#">DIVERSE SYMBOLEN</a>
             <div class="navbar-nav">
-                <a class="nav-link" href="https://github.com/imroi/vru">README</a>
+                <a class="nav-link" href="https://github.com/mapgallery/symbols-vru">README</a>
             </div>
             </div>
           </nav>
